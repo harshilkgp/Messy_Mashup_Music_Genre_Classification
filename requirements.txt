@@ -1,10 +1,37 @@
-numpy
-pandas
-librosa
-matplotlib
-scikit-learn
-xgboost
-torch
-torchaudio
-transformers
-wandb
+# DL-GenAI Project — Messy Mashup
+# Roll No: 23f3001576
+# Install: pip install -r requirements.txt
+
+# ── Core ML / DL ─────────────────────────────────────────
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# ── HuggingFace ──────────────────────────────────────────
+transformers>=4.35.0
+accelerate>=0.24.0
+
+# ── Audio Processing ─────────────────────────────────────
+librosa>=0.10.0
+soundfile>=0.12.1
+resampy>=0.4.2
+
+# ── Classical ML ─────────────────────────────────────────
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# ── Metrics ──────────────────────────────────────────────
+torchmetrics>=1.0.0
+
+# ── Data / Viz ───────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+opencv-python>=4.8.0
+
+# ── Experiment Tracking ──────────────────────────────────
+wandb>=0.16.0
+
+# ── Utilities ────────────────────────────────────────────
+tqdm>=4.65.0
