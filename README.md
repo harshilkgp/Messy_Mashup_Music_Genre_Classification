@@ -1,17 +1,14 @@
 # DL-GenAI Project — Messy Mashup Music Genre Classification
 **Roll No:** 23f3001576 | **Name:** Harshil Jain
 **Programme:** BS in Data Science and Applications (Diploma Level)
-**Term:** January 2026
 
 ---
 
-## 🏆 Kaggle Score: 0.90+ Macro F1
-> Cutoff required: 0.80 | **Exceeded by 12.5%**
+## 🏆 Kaggle Score: 0.9037 Macro F1
 
 **Competition:** [Jan 2026 DLGenAI Project - Messy Mashup](https://www.kaggle.com/competitions/jan-2026-dl-gen-ai-project)
 
 ---
-
 ## 📌 Problem Statement
 Classify audio mashups into 10 music genres under realistic noisy conditions.
 Test data is constructed by cross-mixing instrument stems from different songs
@@ -21,7 +18,7 @@ of the same genre with added ESC-50 environmental noise.
 
 ---
 
-## 🧠 Models Developed
+##  Models Developed
 
 | Milestone | Branch | Model | Approach | Val Macro F1 |
 |-----------|--------|-------|----------|--------------|
